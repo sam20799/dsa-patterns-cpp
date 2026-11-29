@@ -44,9 +44,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 
 ### Binary Search
 
-10 / 15
+11 / 15
 
-[█████████████░░░░░░░] 67%
+[███████████████░░░░░] 73%
 
 ### Linked List
 
@@ -118,9 +118,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 ## 🎯 Overall Progress
 
 <!-- OVERALL:START -->
-46 / 205 Problems
+47 / 205 Problems
 
-[████░░░░░░░░░░░░░░░░] 22%
+[█████░░░░░░░░░░░░░░░] 23%
 <!-- OVERALL:END -->
 
 ## 🧠 Focus
