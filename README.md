@@ -68,9 +68,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 
 ### Heap / Priority Queue
 
-4 / 10
+5 / 10
 
-[████████░░░░░░░░░░░░] 40%
+[██████████░░░░░░░░░░] 50%
 
 ### Greedy
 
@@ -118,9 +118,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 ## 🎯 Overall Progress
 
 <!-- OVERALL:START -->
-52 / 205 Problems
+53 / 205 Problems
 
-[█████░░░░░░░░░░░░░░░] 25%
+[█████░░░░░░░░░░░░░░░] 26%
 <!-- OVERALL:END -->
 
 ## 🧠 Focus
