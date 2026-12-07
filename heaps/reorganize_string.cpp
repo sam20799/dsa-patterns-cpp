@@ -46,7 +46,7 @@ string reorganizeString(string s) {
         }
         else{
             if(pq.empty()) return "";  // can't be rearranged
-            pair<int,char>p2 = pq.top(); // hold current item and insert next item p on hold and p2 will be inserted;
+            pair<int,char>p2 = pq.top(); // hold current item and insert next item. p on hold and p2 will be inserted;
             pq.pop();
             res.push_back(p2.second);
             seat++;

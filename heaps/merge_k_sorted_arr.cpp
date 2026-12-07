@@ -34,7 +34,7 @@ vector<int> mergeArrays(vector<vector<int>> &mat) {
     priority_queue<Node,vector<Node>,cmp> pq;
     vector<int>res;
 
-    // pushing entire 1st col in heap initially
+    // pushing 1st item of each row /entire 1st col in heap initially
     for(int i=0;i<n;i++){
         pq.push({mat[i][0],i,0});
     }
@@ -48,7 +48,7 @@ vector<int> mergeArrays(vector<vector<int>> &mat) {
 
         res.push_back(value);
         if(col<m-1){
-            pq.push({mat[row][col+1],row,col+1});
+            pq.push({mat[row][col+1],row,col+1}); // push all 3{value,row,next col};
         }
     }
 
