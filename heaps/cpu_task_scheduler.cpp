@@ -36,18 +36,18 @@ int leastInterval(vector<char>& tasks, int n) {
             char child = p.second;
 
             if(free[child]<= seat){
-                if(fq>1){
+                if(fq>1){                  // before increasing seat handle the next posi of current child and update the frequency
                     pq.push({fq-1,child});
                     free[child] = seat+n+1;
                 }
-                break;
+                break; // since we can place child here. break current loop increment seat move to next child in heap
             }
-            else{
+            else{                  // if this child cant be placed here put it on hold
                 pulled.push_back(p);
             }
 
         }
-        for(int i=0;i<pulled.size();i++){
+        for(int i=0;i<pulled.size();i++){ // bring back all child that are on hold
             pq.push(pulled[i]);
         }
         seat++;
