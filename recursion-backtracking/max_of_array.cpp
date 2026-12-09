@@ -1,5 +1,5 @@
 /*
-Problem: Basic
+Problem: max of array
 Platform: Basic
 Problem Link: 
 Pattern: Recursion & Backtracking
