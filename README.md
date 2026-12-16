@@ -56,9 +56,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 
 ### Recursion & Backtracking
 
-7 / 10
+8 / 10
 
-[██████████████░░░░░░] 70%
+[████████████████░░░░] 80%
 
 ### Trees & BST
 
@@ -118,7 +118,7 @@ A structured collection of ~200 Data Structures & Algorithms problems
 ## 🎯 Overall Progress
 
 <!-- OVERALL:START -->
-63 / 205 Problems
+64 / 205 Problems
 
 [██████░░░░░░░░░░░░░░] 31%
 <!-- OVERALL:END -->
