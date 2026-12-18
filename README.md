@@ -62,9 +62,9 @@ A structured collection of ~200 Data Structures & Algorithms problems
 
 ### Trees & BST
 
-1 / 15
+2 / 15
 
-[█░░░░░░░░░░░░░░░░░░░] 7%
+[███░░░░░░░░░░░░░░░░░] 13%
 
 ### Heap / Priority Queue
 
@@ -118,7 +118,7 @@ A structured collection of ~200 Data Structures & Algorithms problems
 ## 🎯 Overall Progress
 
 <!-- OVERALL:START -->
-65 / 205 Problems
+66 / 205 Problems
 
 [██████░░░░░░░░░░░░░░] 32%
 <!-- OVERALL:END -->
