@@ -3,7 +3,7 @@ Problem: 102. Binary Tree Level Order Traversal
 Platform: LeetCode
 Problem Link: https://leetcode.com/problems/binary-tree-level-order-traversal/description/
 Pattern: Trees & BST
-Difficulty: Easy
+Difficulty: Medium
 */
 
 #include <iostream>
