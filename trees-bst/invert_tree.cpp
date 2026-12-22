@@ -28,6 +28,8 @@ class TreeNode{
 TreeNode* invertTree(TreeNode* root) {
     if(root == nullptr) return nullptr;
     swap(root->left,root->right);
+    // why swapping works cuz: childs are attached with its root
+    // so if root goes. it brings its entire subtree with itself. 
     invertTree(root->left);
     invertTree(root->right);
     return root;
