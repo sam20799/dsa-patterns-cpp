@@ -1,3 +1,12 @@
+/*
+Problem: 236. Lowest Common Ancestor of a Binary Tree
+Platform: LeetCode
+Problem Link: https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+Pattern: Trees & BST
+Difficulty: Medium
+*/
+
+
 #include <iostream>
 using namespace std;
 
